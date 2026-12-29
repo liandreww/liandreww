@@ -11,6 +11,7 @@ I'm a Data Science undergraduate at Telkom University. I work mostly on language
 | --- | --- | --- |
 | **[Consumer Risk Mapping](https://github.com/liandreww/Fesmaro-2026-Big-Data-Competition)**<br>Fesmaro 2026, team project | Groups 3.6 million product reviews by meaning, then ranks the groups by consumer risk | 95.6% sentiment accuracy on 500,000 held-out reviews; 548 clusters found |
 | **[Indonesian Tweet Classification](https://github.com/liandreww/Satria-Data)**<br>Satria Data 2026 internal selection, team project | Sorts tweets about the free school meals programme into 8 topics with a three-model ensemble | 0.69 balanced accuracy on validation, up from 0.66 for the best single model |
+| **[KODMOD](https://github.com/BPKB-Team/kodmod-ai)**<br>BPKB Team, team project | An audio-first AI tutor for visually impaired students that talks through problems with them | AI engine (LangGraph, FastAPI) and web app (Next.js) |
 | **[Multi-Agent Auto-Grading](https://github.com/liandreww/multi-agent-auto-grading-system)**<br>Prototype | Three LLM agents review the style and logic of student pseudocode and return structured feedback | In development |
 
 ## Tools
